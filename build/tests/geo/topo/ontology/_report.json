@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.geo.topo.ontology - Topo-Feature Ontology",
   "bblockName": "Topo-Feature Ontology",
   "bblockId": "ogc.geo.topo.ontology",
-  "generated": "2026-11-24T22:42:45.980226+00:00",
+  "generated": "2026-11-30T11:28:33.843513+00:00",
   "result": true,
   "items": [
     {
@@ -55,7 +55,7 @@
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "n931cfba8b08d4bc78a64cebc3b1e83a7b1",
+              "focusNode": "n0aae173a55cf4a01b3887c3c6c60daa6b1",
               "resultPath": "geojson:radius",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#MinCountConstraintComponent",
               "sourceShape": null,
@@ -65,20 +65,20 @@
               "shaclFile": "_sources/ontology/shapes.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:MinCountConstraintComponent):\n  Source shape: :RadiusRequiredShape/sh:property (path geojson:radius)\n  Focus node: _:n931cfba8b08d4bc78a64cebc3b1e83a7b1\n  Result path: geojson:radius\n  Message: An arc by chord or circle by centre has exactly one radius."
+              "message": "Violation (sh:MinCountConstraintComponent):\n  Source shape: :RadiusRequiredShape/sh:property (path geojson:radius)\n  Focus node: _:n0aae173a55cf4a01b3887c3c6c60daa6b1\n  Result path: geojson:radius\n  Message: An arc by chord or circle by centre has exactly one radius."
             },
             {
               "shaclFile": "_sources/ontology/shapes.shacl",
               "focusNodes": {
-                ":OrientedReferenceShape": {
-                  "nodes": []
-                },
-                ":RadiusRequiredShape": {
+                ":OrientedArcShape": {
                   "nodes": [
                     "ex:arcByChordNoRadius/geojson:topology"
                   ]
                 },
-                ":OrientedArcShape": {
+                ":OrientedReferenceShape": {
+                  "nodes": []
+                },
+                ":RadiusRequiredShape": {
                   "nodes": [
                     "ex:arcByChordNoRadius/geojson:topology"
                   ]
@@ -88,7 +88,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :OrientedReferenceShape: *none*\n - Shape :RadiusRequiredShape: ex:arcByChordNoRadius/geojson:topology\n - Shape :OrientedArcShape: ex:arcByChordNoRadius/geojson:topology\n - Shape :DirectedReferencesShape: *none*\n"
+              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :OrientedArcShape: ex:arcByChordNoRadius/geojson:topology\n - Shape :OrientedReferenceShape: *none*\n - Shape :RadiusRequiredShape: ex:arcByChordNoRadius/geojson:topology\n - Shape :DirectedReferencesShape: *none*\n"
             }
           ]
         }
@@ -137,14 +137,14 @@
             {
               "op": "shacl-report",
               "shaclFile": "_sources/ontology/shapes.shacl",
-              "graph": "@prefix : <https://purl.org/geojson/topo#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:detail [ a sh:ValidationResult ;\n                    sh:focusNode _:nf273b540694a4f268c8c7a29a4f41425b2 ;\n                    sh:resultMessage \"An oriented reference has exactly one orientation, '+' or '-'.\"@en ;\n                    sh:resultPath :orientation ;\n                    sh:resultSeverity sh:Violation ;\n                    sh:sourceConstraintComponent sh:InConstraintComponent ;\n                    sh:sourceShape _:n86f79260943e4959b535e1c0dc93a932b2 ;\n                    sh:value \"forward\" ] ;\n            sh:focusNode [ a :Ring ;\n                    :directedReferences ( [ :orientation \"forward\" ;\n                                :ref <urn:uuid:c60507ba-226b-4e49-a702-e9afef899b23> ] ) ] ;\n            sh:resultMessage \"Directed references are a non-empty list of oriented references.\"@en ;\n            sh:resultPath ( :directedReferences [ sh:zeroOrMorePath rdf:rest ] rdf:first ) ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:NodeConstraintComponent ;\n            sh:sourceShape [ sh:message \"Directed references are a non-empty list of oriented references.\"@en ;\n                    sh:minCount 1 ;\n                    sh:node :OrientedReferenceShape ;\n                    sh:path ( :directedReferences [ sh:zeroOrMorePath rdf:rest ] rdf:first ) ] ;\n            sh:value _:nf273b540694a4f268c8c7a29a4f41425b2 ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:nf273b540694a4f268c8c7a29a4f41425b2 ;\n            sh:resultMessage \"An oriented reference has exactly one orientation, '+' or '-'.\"@en ;\n            sh:resultPath :orientation ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:InConstraintComponent ;\n            sh:sourceShape _:n86f79260943e4959b535e1c0dc93a932b2 ;\n            sh:value \"forward\" ] .\n\n_:N8edda574ec7e47c6a7545506869a1715 rdf:first \"-\" ;\n    rdf:rest () .\n\n_:Ncf7256f6fc49426387c4e99993ce88aa rdf:first \"+\" ;\n    rdf:rest _:N8edda574ec7e47c6a7545506869a1715 .\n\n_:n86f79260943e4959b535e1c0dc93a932b2 sh:in _:Ncf7256f6fc49426387c4e99993ce88aa ;\n    sh:maxCount 1 ;\n    sh:message \"An oriented reference has exactly one orientation, '+' or '-'.\"@en ;\n    sh:minCount 1 ;\n    sh:path :orientation .\n\n_:nf273b540694a4f268c8c7a29a4f41425b2 :orientation \"forward\" ;\n    :ref <urn:uuid:c60507ba-226b-4e49-a702-e9afef899b23> .\n\n",
+              "graph": "@prefix : <https://purl.org/geojson/topo#> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:detail [ a sh:ValidationResult ;\n                    sh:focusNode _:n05ba21315ed74acdb350554b77afdc32b2 ;\n                    sh:resultMessage \"An oriented reference has exactly one orientation, '+' or '-'.\"@en ;\n                    sh:resultPath :orientation ;\n                    sh:resultSeverity sh:Violation ;\n                    sh:sourceConstraintComponent sh:InConstraintComponent ;\n                    sh:sourceShape _:n2a5370255b2742d98e918ab836c94b1fb2 ;\n                    sh:value \"forward\" ] ;\n            sh:focusNode [ a :Ring ;\n                    :directedReferences ( [ :orientation \"forward\" ;\n                                :ref <urn:uuid:c60507ba-226b-4e49-a702-e9afef899b23> ] ) ] ;\n            sh:resultMessage \"Directed references are a non-empty list of oriented references.\"@en ;\n            sh:resultPath ( :directedReferences [ sh:zeroOrMorePath rdf:rest ] rdf:first ) ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:NodeConstraintComponent ;\n            sh:sourceShape [ sh:message \"Directed references are a non-empty list of oriented references.\"@en ;\n                    sh:minCount 1 ;\n                    sh:node :OrientedReferenceShape ;\n                    sh:path ( :directedReferences [ sh:zeroOrMorePath rdf:rest ] rdf:first ) ] ;\n            sh:value _:n05ba21315ed74acdb350554b77afdc32b2 ],\n        [ a sh:ValidationResult ;\n            sh:focusNode _:n05ba21315ed74acdb350554b77afdc32b2 ;\n            sh:resultMessage \"An oriented reference has exactly one orientation, '+' or '-'.\"@en ;\n            sh:resultPath :orientation ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:InConstraintComponent ;\n            sh:sourceShape _:n2a5370255b2742d98e918ab836c94b1fb2 ;\n            sh:value \"forward\" ] .\n\n_:N3fbbed55335e4e72b55469bf92fdd35b rdf:first \"-\" ;\n    rdf:rest () .\n\n_:N8fdcda0eac6648f1acf56bcd3340d520 rdf:first \"+\" ;\n    rdf:rest _:N3fbbed55335e4e72b55469bf92fdd35b .\n\n_:n2a5370255b2742d98e918ab836c94b1fb2 sh:in _:N8fdcda0eac6648f1acf56bcd3340d520 ;\n    sh:maxCount 1 ;\n    sh:message \"An oriented reference has exactly one orientation, '+' or '-'.\"@en ;\n    sh:minCount 1 ;\n    sh:path :orientation .\n\n_:n05ba21315ed74acdb350554b77afdc32b2 :orientation \"forward\" ;\n    :ref <urn:uuid:c60507ba-226b-4e49-a702-e9afef899b23> .\n\n",
               "isError": false,
               "message": "Validation result for _sources/ontology/shapes.shacl: 3 violations"
             },
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "nf273b540694a4f268c8c7a29a4f41425b2",
+              "focusNode": "n05ba21315ed74acdb350554b77afdc32b2",
               "resultPath": "topo:orientation",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#InConstraintComponent",
               "sourceShape": null,
@@ -154,12 +154,12 @@
               "shaclFile": "_sources/ontology/shapes.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:InConstraintComponent):\n  Source shape: :OrientedReferenceShape/sh:property (path :orientation)\n  Focus node: _:nf273b540694a4f268c8c7a29a4f41425b2\n  Result path: topo:orientation\n  Value: \"forward\"\n  Message: An oriented reference has exactly one orientation, '+' or '-'."
+              "message": "Violation (sh:InConstraintComponent):\n  Source shape: :OrientedReferenceShape/sh:property (path :orientation)\n  Focus node: _:n05ba21315ed74acdb350554b77afdc32b2\n  Result path: topo:orientation\n  Value: \"forward\"\n  Message: An oriented reference has exactly one orientation, '+' or '-'."
             },
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "nf273b540694a4f268c8c7a29a4f41425b2",
+              "focusNode": "n05ba21315ed74acdb350554b77afdc32b2",
               "resultPath": "topo:orientation",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#InConstraintComponent",
               "sourceShape": null,
@@ -169,35 +169,35 @@
               "shaclFile": "_sources/ontology/shapes.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:InConstraintComponent):\n  Source shape: :OrientedReferenceShape/sh:property (path :orientation)\n  Focus node: _:nf273b540694a4f268c8c7a29a4f41425b2\n  Result path: topo:orientation\n  Value: \"forward\"\n  Message: An oriented reference has exactly one orientation, '+' or '-'."
+              "message": "Violation (sh:InConstraintComponent):\n  Source shape: :OrientedReferenceShape/sh:property (path :orientation)\n  Focus node: _:n05ba21315ed74acdb350554b77afdc32b2\n  Result path: topo:orientation\n  Value: \"forward\"\n  Message: An oriented reference has exactly one orientation, '+' or '-'."
             },
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "nf273b540694a4f268c8c7a29a4f41425b1",
+              "focusNode": "n05ba21315ed74acdb350554b77afdc32b1",
               "resultPath": "topo:directedReferences/rdf:rest*/rdf:first",
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#NodeConstraintComponent",
               "sourceShape": null,
               "sourceShapeDescription": ":DirectedReferencesShape/sh:property (path :directedReferences/rdf:rest*/rdf:first)",
-              "value": "_:nf273b540694a4f268c8c7a29a4f41425b2",
+              "value": "_:n05ba21315ed74acdb350554b77afdc32b2",
               "resultMessage": "Directed references are a non-empty list of oriented references.",
               "shaclFile": "_sources/ontology/shapes.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:NodeConstraintComponent):\n  Source shape: :DirectedReferencesShape/sh:property (path :directedReferences/rdf:rest*/rdf:first)\n  Focus node: _:nf273b540694a4f268c8c7a29a4f41425b1\n  Result path: topo:directedReferences/rdf:rest*/rdf:first\n  Value: _:nf273b540694a4f268c8c7a29a4f41425b2\n  Message: Directed references are a non-empty list of oriented references."
+              "message": "Violation (sh:NodeConstraintComponent):\n  Source shape: :DirectedReferencesShape/sh:property (path :directedReferences/rdf:rest*/rdf:first)\n  Focus node: _:n05ba21315ed74acdb350554b77afdc32b1\n  Result path: topo:directedReferences/rdf:rest*/rdf:first\n  Value: _:n05ba21315ed74acdb350554b77afdc32b2\n  Message: Directed references are a non-empty list of oriented references."
             },
             {
               "shaclFile": "_sources/ontology/shapes.shacl",
               "focusNodes": {
+                ":OrientedArcShape": {
+                  "nodes": []
+                },
                 ":OrientedReferenceShape": {
                   "nodes": [
                     "<urn:uuid:5f0d9a2e-ring-bad-orientation>/geojson:topology/topo:directedReferences/rdf:first"
                   ]
                 },
                 ":RadiusRequiredShape": {
-                  "nodes": []
-                },
-                ":OrientedArcShape": {
                   "nodes": []
                 },
                 ":DirectedReferencesShape": {
@@ -207,7 +207,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :OrientedReferenceShape: <urn:uuid:5f0d9a2e-ring-bad-orientation>/geojson:topology/topo:directedReferences/rdf:first\n - Shape :RadiusRequiredShape: *none*\n - Shape :OrientedArcShape: *none*\n - Shape :DirectedReferencesShape: <urn:uuid:5f0d9a2e-ring-bad-orientation>/geojson:topology\n"
+              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :OrientedArcShape: *none*\n - Shape :OrientedReferenceShape: <urn:uuid:5f0d9a2e-ring-bad-orientation>/geojson:topology/topo:directedReferences/rdf:first\n - Shape :RadiusRequiredShape: *none*\n - Shape :DirectedReferencesShape: <urn:uuid:5f0d9a2e-ring-bad-orientation>/geojson:topology\n"
             }
           ]
         }
@@ -262,33 +262,33 @@
             {
               "shaclFile": "_sources/ontology/shapes.shacl",
               "focusNodes": {
-                ":OrientedReferenceShape": {
-                  "nodes": [
-                    "<urn:uuid:5f0d9a2e-ring-example>/geojson:topology/topo:directedReferences/rdf:first",
-                    "_:n50c3bb5732e14e7e93e0f8fbe5e453f3b4",
-                    "_:n50c3bb5732e14e7e93e0f8fbe5e453f3b3",
-                    "_:n50c3bb5732e14e7e93e0f8fbe5e453f3b5",
-                    "_:n50c3bb5732e14e7e93e0f8fbe5e453f3b12",
-                    "<urn:uuid:5f0d9a2e-solid-example>/geojson:topology/topo:directedReferences/rdf:first"
-                  ]
-                },
-                ":RadiusRequiredShape": {
-                  "nodes": []
-                },
                 ":OrientedArcShape": {
                   "nodes": [
                     "ex:arcWithCentre/geojson:topology"
                   ]
                 },
+                ":OrientedReferenceShape": {
+                  "nodes": [
+                    "_:nbbc030af4ac24a66b664aa421ebebe92b5",
+                    "_:nbbc030af4ac24a66b664aa421ebebe92b12",
+                    "_:nbbc030af4ac24a66b664aa421ebebe92b3",
+                    "<urn:uuid:5f0d9a2e-solid-example>/geojson:topology/topo:directedReferences/rdf:first",
+                    "<urn:uuid:5f0d9a2e-ring-example>/geojson:topology/topo:directedReferences/rdf:first",
+                    "_:nbbc030af4ac24a66b664aa421ebebe92b4"
+                  ]
+                },
+                ":RadiusRequiredShape": {
+                  "nodes": []
+                },
                 ":DirectedReferencesShape": {
                   "nodes": [
-                    "<urn:uuid:5f0d9a2e-solid-example>/geojson:topology",
-                    "<urn:uuid:5f0d9a2e-ring-example>/geojson:topology"
+                    "<urn:uuid:5f0d9a2e-ring-example>/geojson:topology",
+                    "<urn:uuid:5f0d9a2e-solid-example>/geojson:topology"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :OrientedReferenceShape: <urn:uuid:5f0d9a2e-ring-example>/geojson:topology/topo:directedReferences/rdf:first,_:n50c3bb5732e14e7e93e0f8fbe5e453f3b4,_:n50c3bb5732e14e7e93e0f8fbe5e453f3b3,_:n50c3bb5732e14e7e93e0f8fbe5e453f3b5,_:n50c3bb5732e14e7e93e0f8fbe5e453f3b12,<urn:uuid:5f0d9a2e-solid-example>/geojson:topology/topo:directedReferences/rdf:first\n - Shape :RadiusRequiredShape: *none*\n - Shape :OrientedArcShape: ex:arcWithCentre/geojson:topology\n - Shape :DirectedReferencesShape: <urn:uuid:5f0d9a2e-solid-example>/geojson:topology,<urn:uuid:5f0d9a2e-ring-example>/geojson:topology\n"
+              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :OrientedArcShape: ex:arcWithCentre/geojson:topology\n - Shape :OrientedReferenceShape: _:nbbc030af4ac24a66b664aa421ebebe92b5,_:nbbc030af4ac24a66b664aa421ebebe92b12,_:nbbc030af4ac24a66b664aa421ebebe92b3,<urn:uuid:5f0d9a2e-solid-example>/geojson:topology/topo:directedReferences/rdf:first,<urn:uuid:5f0d9a2e-ring-example>/geojson:topology/topo:directedReferences/rdf:first,_:nbbc030af4ac24a66b664aa421ebebe92b4\n - Shape :RadiusRequiredShape: *none*\n - Shape :DirectedReferencesShape: <urn:uuid:5f0d9a2e-ring-example>/geojson:topology,<urn:uuid:5f0d9a2e-solid-example>/geojson:topology\n"
             }
           ]
         }

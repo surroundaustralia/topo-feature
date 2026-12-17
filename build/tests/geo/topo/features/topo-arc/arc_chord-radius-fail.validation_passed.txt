@@ -1,5 +1,4 @@
 Validation report for ogc.geo.topo.features.topo-arc - Non-linear Arc and Spline Descriptions using Point topology
-Generated 2026-11-30T11:28:42.284292+00:00
 === General ===
 Test was expected to fail and it did.
 === End General ===
@@ -60,58 +59,58 @@ On instance['topology']:
 
 === SHACL ===
 Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):
- - /github/workspace/_sources/ontology/topo.ttl
  - /github/workspace/_sources/features/topo-feature/../../examples/referenced-objects-closure.ttl
+ - /github/workspace/_sources/ontology/topo.ttl
 Validation result for _sources/features/topo-feature-collection/tests/topo-refs-exist.shacl: no results
 Focus nodes for _sources/features/topo-feature-collection/tests/topo-refs-exist.shacl:
  - Shape toporules:testTopoDirectedReferencesExist: *none*
+ - Shape toporules:testTopoEdgesReferencePoints: *none*
  - Shape toporules:testTopoLinesReferencePoints: *none*
  - Shape toporules:testTopoReferencesExist: <http://www.example.com/features/chord1>/geojson:topology
- - Shape toporules:testTopoEdgesReferencePoints: *none*
 
 Validation result for _sources/features/topo-feature/tests/geometry-coordinates.shacl: no results
 Focus nodes for _sources/features/topo-feature/tests/geometry-coordinates.shacl:
- - Shape _:n1a8988304c464c2f942cf6d1b1f898fab3: *none*
- - Shape _:n1a8988304c464c2f942cf6d1b1f898fab1: *none*
+ - Shape _:cb8e6fe63da47d59f7x2: *none*
+ - Shape _:cb8e6fe63da47d59f7x3: *none*
 
 Validation result for _sources/ontology/shapes.shacl: 2 violations
 
 ** Validation error **
+Violation (sh:MinCountConstraintComponent):
+  Source shape: :RadiusRequiredShape/sh:property (path geojson:radius)
+  Focus node: _:cb92db85903cd5daebx2
+  Result path: geojson:radius
+  Message: An arc by chord or circle by centre has exactly one radius.
+
+** Validation error **
 Violation (sh:InConstraintComponent):
   Source shape: :OrientedArcShape/sh:property (path :orientation)
-  Focus node: _:Nb022e13c79414c45978be874b8c5ed0c
+  Focus node: _:cb92db85903cd5daebx2
   Result path: topo:orientation
   Value: "widdershins"
   Message: An arc with centre or arc by chord has exactly one orientation, 'cw' or 'ccw'.
-
-** Validation error **
-Violation (sh:MinCountConstraintComponent):
-  Source shape: :RadiusRequiredShape/sh:property (path geojson:radius)
-  Focus node: _:Nb022e13c79414c45978be874b8c5ed0c
-  Result path: geojson:radius
-  Message: An arc by chord or circle by centre has exactly one radius.
 Focus nodes for _sources/ontology/shapes.shacl:
+ - Shape :DirectedReferencesShape: *none*
  - Shape :OrientedArcShape: <http://www.example.com/features/chord1>/geojson:topology
  - Shape :OrientedReferenceShape: *none*
  - Shape :RadiusRequiredShape: <http://www.example.com/features/chord1>/geojson:topology
- - Shape :DirectedReferencesShape: *none*
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:
+ - Shape geojson:FeatureShape: <http://www.example.com/features/chord1>
+ - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
+ - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
  - Shape geojson:LinkShape: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
- - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
- - Shape geojson:FeatureShape: <http://www.example.com/features/chord1>
 
 Validation result for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl: no results
 Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:
+ - Shape geojson:FeatureCollectionShape: *none*
+ - Shape geojson:FeatureShape: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:first: *none*
  - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*
  - Shape geojson:GeometryShape: *none*
  - Shape geojson:LinkShape: *none*
- - Shape geojson:FeatureCollectionShape: *none*
- - Shape geojson:FeatureShape: *none*
 
 === End SHACL ===
 

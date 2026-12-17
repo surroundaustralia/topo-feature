@@ -2,7 +2,6 @@
   "title": "Validation report for ogc.geo.topo.features.topo-aggregate-solid - Aggregate Solid Topology Feature",
   "bblockName": "Aggregate Solid Topology Feature",
   "bblockId": "ogc.geo.topo.features.topo-aggregate-solid",
-  "generated": "2026-11-30T11:28:54.014305+00:00",
   "result": true,
   "items": [
     {
@@ -70,7 +69,7 @@
           "entries": [
             {
               "isError": false,
-              "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - /github/workspace/_sources/ontology/topo.ttl\n - /github/workspace/_sources/features/topo-feature/../../examples/referenced-objects-closure.ttl"
+              "message": "Using SHACL closure graph sources (declared closures, ontologies and RDF data resources):\n - /github/workspace/_sources/features/topo-feature/../../examples/referenced-objects-closure.ttl\n - /github/workspace/_sources/ontology/topo.ttl"
             },
             {
               "op": "shacl-report",
@@ -82,6 +81,12 @@
             {
               "shaclFile": "_sources/ontology/shapes.shacl",
               "focusNodes": {
+                ":DirectedReferencesShape": {
+                  "nodes": [
+                    "<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology",
+                    "<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology"
+                  ]
+                },
                 ":OrientedArcShape": {
                   "nodes": []
                 },
@@ -93,16 +98,10 @@
                 },
                 ":RadiusRequiredShape": {
                   "nodes": []
-                },
-                ":DirectedReferencesShape": {
-                  "nodes": [
-                    "<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology",
-                    "<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :OrientedArcShape: *none*\n - Shape :OrientedReferenceShape: <uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology/topo:directedReferences/rdf:first,<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology/topo:directedReferences/rdf:first\n - Shape :RadiusRequiredShape: *none*\n - Shape :DirectedReferencesShape: <uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology,<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology\n"
+              "message": "Focus nodes for _sources/ontology/shapes.shacl:\n - Shape :DirectedReferencesShape: <uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology,<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology\n - Shape :OrientedArcShape: *none*\n - Shape :OrientedReferenceShape: <uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology/topo:directedReferences/rdf:first,<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology/topo:directedReferences/rdf:first\n - Shape :RadiusRequiredShape: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -116,9 +115,12 @@
               "focusNodes": {
                 "toporules:testTopoDirectedReferencesExist": {
                   "nodes": [
-                    "<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology",
-                    "<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology"
+                    "<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology",
+                    "<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology"
                   ]
+                },
+                "toporules:testTopoEdgesReferencePoints": {
+                  "nodes": []
                 },
                 "toporules:testTopoLinesReferencePoints": {
                   "nodes": []
@@ -127,13 +129,10 @@
                   "nodes": [
                     "<uuid:4a5c6e8f-1b2d-4e3f-9a0b-c1d2e3f4a5b6>/geojson:topology"
                   ]
-                },
-                "toporules:testTopoEdgesReferencePoints": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/features/topo-feature-collection/tests/topo-refs-exist.shacl:\n - Shape toporules:testTopoDirectedReferencesExist: <uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology,<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology\n - Shape toporules:testTopoLinesReferencePoints: *none*\n - Shape toporules:testTopoReferencesExist: <uuid:4a5c6e8f-1b2d-4e3f-9a0b-c1d2e3f4a5b6>/geojson:topology\n - Shape toporules:testTopoEdgesReferencePoints: *none*\n"
+              "message": "Focus nodes for _sources/features/topo-feature-collection/tests/topo-refs-exist.shacl:\n - Shape toporules:testTopoDirectedReferencesExist: <uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>/geojson:topology,<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>/geojson:topology\n - Shape toporules:testTopoEdgesReferencePoints: *none*\n - Shape toporules:testTopoLinesReferencePoints: *none*\n - Shape toporules:testTopoReferencesExist: <uuid:4a5c6e8f-1b2d-4e3f-9a0b-c1d2e3f4a5b6>/geojson:topology\n"
             },
             {
               "op": "shacl-report",
@@ -145,15 +144,15 @@
             {
               "shaclFile": "_sources/features/topo-feature/tests/geometry-coordinates.shacl",
               "focusNodes": {
-                "_:nd1d3785b735a483d82338d35c238c371b3": {
+                "_:cb8e6fe63da47d59f7x2": {
                   "nodes": []
                 },
-                "_:nd1d3785b735a483d82338d35c238c371b1": {
+                "_:cb8e6fe63da47d59f7x3": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/features/topo-feature/tests/geometry-coordinates.shacl:\n - Shape _:nd1d3785b735a483d82338d35c238c371b3: *none*\n - Shape _:nd1d3785b735a483d82338d35c238c371b1: *none*\n"
+              "message": "Focus nodes for _sources/features/topo-feature/tests/geometry-coordinates.shacl:\n - Shape _:cb8e6fe63da47d59f7x2: *none*\n - Shape _:cb8e6fe63da47d59f7x3: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -165,28 +164,28 @@
             {
               "shaclFile": "https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl",
               "focusNodes": {
-                "geojson:GeometryShape": {
-                  "nodes": []
+                "geojson:FeatureShape": {
+                  "nodes": [
+                    "<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>",
+                    "<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>",
+                    "<uuid:4a5c6e8f-1b2d-4e3f-9a0b-c1d2e3f4a5b6>"
+                  ]
                 },
-                "geojson:LinkShape": {
+                "geojson:GeometryShape/sh:or/rdf:first": {
                   "nodes": []
                 },
                 "geojson:GeometryShape/sh:or/rdf:rest/rdf:first": {
                   "nodes": []
                 },
-                "geojson:GeometryShape/sh:or/rdf:first": {
+                "geojson:GeometryShape": {
                   "nodes": []
                 },
-                "geojson:FeatureShape": {
-                  "nodes": [
-                    "<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>",
-                    "<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>",
-                    "<uuid:4a5c6e8f-1b2d-4e3f-9a0b-c1d2e3f4a5b6>"
-                  ]
+                "geojson:LinkShape": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:FeatureShape: <uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>,<uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>,<uuid:4a5c6e8f-1b2d-4e3f-9a0b-c1d2e3f4a5b6>\n"
+              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/feature/shapes.shacl:\n - Shape geojson:FeatureShape: <uuid:2a9e6b1a-6a3e-4b8a-9b0a-1a2b3c4d5e6f>,<uuid:3b8f7c2b-7b4f-4c9b-8c1b-2b3c4d5e6f70>,<uuid:4a5c6e8f-1b2d-4e3f-9a0b-c1d2e3f4a5b6>\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -198,6 +197,14 @@
             {
               "shaclFile": "https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl",
               "focusNodes": {
+                "geojson:FeatureCollectionShape": {
+                  "nodes": [
+                    "<uuid:1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f>"
+                  ]
+                },
+                "geojson:FeatureShape": {
+                  "nodes": []
+                },
                 "geojson:GeometryShape/sh:or/rdf:first": {
                   "nodes": []
                 },
@@ -209,18 +216,10 @@
                 },
                 "geojson:LinkShape": {
                   "nodes": []
-                },
-                "geojson:FeatureCollectionShape": {
-                  "nodes": [
-                    "<uuid:1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f>"
-                  ]
-                },
-                "geojson:FeatureShape": {
-                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n - Shape geojson:FeatureCollectionShape: <uuid:1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f>\n - Shape geojson:FeatureShape: *none*\n"
+              "message": "Focus nodes for https://opengeospatial.github.io/bblocks/registereditems/geo/features/featureCollection/shapes.shacl:\n - Shape geojson:FeatureCollectionShape: <uuid:1c2d3e4f-5a6b-4c7d-8e9f-0a1b2c3d4e5f>\n - Shape geojson:FeatureShape: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:first: *none*\n - Shape geojson:GeometryShape/sh:or/rdf:rest/rdf:first: *none*\n - Shape geojson:GeometryShape: *none*\n - Shape geojson:LinkShape: *none*\n"
             }
           ]
         }

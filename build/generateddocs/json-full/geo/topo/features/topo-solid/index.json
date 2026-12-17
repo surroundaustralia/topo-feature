@@ -9,7 +9,7 @@
   "itemClass": "schema",
   "register": "ogcincubator",
   "version": "0.1",
-  "dateOfLastChange": "2026-11-01",
+  "dateOfLastChange": "2026-12-17",
   "sources": [],
   "maturity": "development",
   "scope": "unstable",
@@ -181,13 +181,13 @@
             }
           },
           "sizeBytes": 547,
-          "code": "{\n  \"id\": \"uuid:7c9bc347-8ba2-48fb-97e6-cc3e223e1ae9\",\n  \"type\": \"Feature\",\n  \"geometry\": null,\n  \"topology\": {\n    \"type\": \"Solid\",\n    \"directed_references\": [\n      {\n        \"ref\": \"uuid:e7bbe46f-e375-42b6-84aa-e284bc0b9568\",\n        \"orientation\": \"+\"\n      },\n      {\n        \"ref\": \"uuid:97a089af-4929-4d36-8e01-74f573343edb\",\n        \"orientation\": \"-\"\n      }\n    ]\n  },\n  \"properties\": {\n    \"description\": \"Cube with a void: outer Shell ('+') bounds the solid, inner Shell ('-') bounds the interior cavity\",\n    \"volume\": 487.765\n  }\n}\n"
+          "code": "{\n  \"id\": \"uuid:7c9bc347-8ba2-48fb-97e6-cc3e223e1ae9\",\n  \"type\": \"Feature\",\n  \"geometry\": null,\n  \"topology\": {\n    \"type\": \"Solid\",\n    \"directed_references\": [\n      {\n        \"ref\": \"uuid:e7bbe46f-e375-42b6-84aa-e284bc0b9568\",\n        \"orientation\": \"+\"\n      },\n      {\n        \"ref\": \"uuid:97a089af-4929-4d36-8e01-74f573343edb\",\n        \"orientation\": \"-\"\n      }\n    ]\n  },\n  \"properties\": {\n    \"description\": \"Cube with a void: outer Shell ('+') bounds the solid, inner Shell ('-') bounds the interior cavity\",\n    \"volume\": 487.736\n  }\n}\n"
         },
         {
           "language": "jsonld",
           "url": "https://ogcincubator.github.io/topo-feature/build/tests/geo/topo/features/topo-solid/example_2_1.jsonld",
           "sizeBytes": 667,
-          "code": "{\n  \"@context\": \"https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/features/topo-solid/context.jsonld\",\n  \"id\": \"uuid:7c9bc347-8ba2-48fb-97e6-cc3e223e1ae9\",\n  \"type\": \"Feature\",\n  \"geometry\": null,\n  \"topology\": {\n    \"type\": \"Solid\",\n    \"directed_references\": [\n      {\n        \"ref\": \"uuid:e7bbe46f-e375-42b6-84aa-e284bc0b9568\",\n        \"orientation\": \"+\"\n      },\n      {\n        \"ref\": \"uuid:97a089af-4929-4d36-8e01-74f573343edb\",\n        \"orientation\": \"-\"\n      }\n    ]\n  },\n  \"properties\": {\n    \"description\": \"Cube with a void: outer Shell ('+') bounds the solid, inner Shell ('-') bounds the interior cavity\",\n    \"volume\": 487.765\n  }\n}"
+          "code": "{\n  \"@context\": \"https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/features/topo-solid/context.jsonld\",\n  \"id\": \"uuid:7c9bc347-8ba2-48fb-97e6-cc3e223e1ae9\",\n  \"type\": \"Feature\",\n  \"geometry\": null,\n  \"topology\": {\n    \"type\": \"Solid\",\n    \"directed_references\": [\n      {\n        \"ref\": \"uuid:e7bbe46f-e375-42b6-84aa-e284bc0b9568\",\n        \"orientation\": \"+\"\n      },\n      {\n        \"ref\": \"uuid:97a089af-4929-4d36-8e01-74f573343edb\",\n        \"orientation\": \"-\"\n      }\n    ]\n  },\n  \"properties\": {\n    \"description\": \"Cube with a void: outer Shell ('+') bounds the solid, inner Shell ('-') bounds the interior cavity\",\n    \"volume\": 487.736\n  }\n}"
         },
         {
           "language": "ttl",
@@ -198,7 +198,7 @@
       ]
     }
   ],
-  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: 'A Solid feature: a volumetric region bounded by one or more oriented\n  Shell references. geometry must be null.'\n$defs:\n  testCollection:\n    $anchor: testCollection\n    description: A convenience ref to a complete, testable collection objects and\n      references\n    $ref: https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/features/topo-feature-collection/schema.yaml\nallOf:\n- $ref: https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/features/topo-feature/schema.yaml\n- properties:\n    geometry:\n      type: 'null'\n    topology:\n      properties:\n        type:\n          type: string\n          const: Solid\n        directed_references:\n          type: array\n          description: Ordered list of oriented Shell references bounding the solid.\n            The first entry is the outer boundary Shell; any additional entries describe\n            interior void Shells.\n          items:\n            $ref: https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/datatypes/oriented-ref/schema.yaml\n          minItems: 1\n      required:\n      - type\n      - directed_references\n      not:\n        required:\n        - references\n  required:\n  - topology\nx-bblocks-metadata:\n  itemIdentifier: ogc.geo.topo.features.topo-solid\n  register: https://ogcincubator.github.io/topo-feature/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-11-01'\n",
+  "annotatedSchema": "$schema: https://json-schema.org/draft/2020-12/schema\ndescription: 'A Solid feature: a volumetric region bounded by one or more oriented\n  Shell references. geometry must be null.'\n$defs:\n  testCollection:\n    $anchor: testCollection\n    description: A convenience ref to a complete, testable collection objects and\n      references\n    $ref: https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/features/topo-feature-collection/schema.yaml\nallOf:\n- $ref: https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/features/topo-feature/schema.yaml\n- properties:\n    geometry:\n      type: 'null'\n    topology:\n      properties:\n        type:\n          type: string\n          const: Solid\n        directed_references:\n          type: array\n          description: Ordered list of oriented Shell references bounding the solid.\n            The first entry is the outer boundary Shell; any additional entries describe\n            interior void Shells.\n          items:\n            $ref: https://ogcincubator.github.io/topo-feature/build/annotated/geo/topo/datatypes/oriented-ref/schema.yaml\n          minItems: 1\n      required:\n      - type\n      - directed_references\n      not:\n        required:\n        - references\n  required:\n  - topology\nx-bblocks-metadata:\n  itemIdentifier: ogc.geo.topo.features.topo-solid\n  register: https://ogcincubator.github.io/topo-feature/build/register.json\n  version: '0.1'\n  dateOfLastChange: '2026-12-17'\n",
   "gitRepository": "https://github.com/ogcincubator/topo-feature",
   "gitPath": "_sources/features/topo-solid"
 }

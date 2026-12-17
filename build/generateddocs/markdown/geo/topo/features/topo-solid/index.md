@@ -1649,7 +1649,7 @@ solid.
   },
   "properties": {
     "description": "Cube with a void: outer Shell ('+') bounds the solid, inner Shell ('-') bounds the interior cavity",
-    "volume": 487.765
+    "volume": 487.736
   }
 }
 
@@ -1677,7 +1677,7 @@ solid.
   },
   "properties": {
     "description": "Cube with a void: outer Shell ('+') bounds the solid, inner Shell ('-') bounds the interior cavity",
-    "volume": 487.765
+    "volume": 487.736
   }
 }
 ```
@@ -1739,7 +1739,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.geo.topo.features.topo-solid
   register: https://ogcincubator.github.io/topo-feature/build/register.json
   version: '0.1'
-  dateOfLastChange: '2026-11-01'
+  dateOfLastChange: '2026-12-17'
 
 ```
 

@@ -162,7 +162,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419160999591,
               -31.88795465588693,
-              2.5
+              -28.786
             ]
           },
           "place": {
@@ -194,7 +194,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419062965137,
               -31.888044843628364,
-              2.5
+              -28.786
             ]
           },
           "place": {
@@ -226,7 +226,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408493587124,
               -31.88804400722897,
-              2.5
+              -28.787
             ]
           },
           "place": {
@@ -258,7 +258,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408591631878,
               -31.887953819490452,
-              2.5
+              -28.787
             ]
           },
           "place": {
@@ -290,7 +290,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419160999591,
               -31.88795465588693,
-              12.5
+              -18.786
             ]
           },
           "place": {
@@ -322,7 +322,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419062965137,
               -31.888044843628364,
-              12.5
+              -18.786
             ]
           },
           "place": {
@@ -354,7 +354,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408591631878,
               -31.887953819490452,
-              12.5
+              -18.787
             ]
           },
           "place": {
@@ -386,7 +386,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408493587124,
               -31.88804400722897,
-              12.5
+              -18.787
             ]
           },
           "place": {
@@ -1118,7 +1118,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419160999591,
               -31.88795465588693,
-              2.5
+              -28.786
             ]
           },
           "place": {
@@ -1150,7 +1150,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419062965137,
               -31.888044843628364,
-              2.5
+              -28.786
             ]
           },
           "place": {
@@ -1182,7 +1182,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408493587124,
               -31.88804400722897,
-              2.5
+              -28.787
             ]
           },
           "place": {
@@ -1214,7 +1214,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408591631878,
               -31.887953819490452,
-              2.5
+              -28.787
             ]
           },
           "place": {
@@ -1246,7 +1246,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419160999591,
               -31.88795465588693,
-              12.5
+              -18.786
             ]
           },
           "place": {
@@ -1278,7 +1278,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99419062965137,
               -31.888044843628364,
-              12.5
+              -18.786
             ]
           },
           "place": {
@@ -1310,7 +1310,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408591631878,
               -31.887953819490452,
-              12.5
+              -18.787
             ]
           },
           "place": {
@@ -1342,7 +1342,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             "coordinates": [
               115.99408493587124,
               -31.88804400722897,
-              12.5
+              -18.787
             ]
           },
           "place": {
@@ -2203,7 +2203,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048685e+05 6.471533e+06 2.5e+00 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159941e+02 -3.188804e+01 2.5e+00 ) ] .
+            geojson:coordinates ( 1.159941e+02 -3.188804e+01 -2.8787e+01 ) ] .
 
 <uuid:5ea43aac-1f62-4d89-9750-429a522242f7> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -2211,7 +2211,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048785e+05 6.471542e+06 2.5e+00 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159942e+02 -3.188795e+01 2.5e+00 ) ] .
+            geojson:coordinates ( 1.159942e+02 -3.188795e+01 -2.8786e+01 ) ] .
 
 <uuid:74e9be6d-8c3d-4474-a239-5a0fa8025269> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -2219,7 +2219,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048785e+05 6.471533e+06 1.25e+01 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159942e+02 -3.188804e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159942e+02 -3.188804e+01 -1.8786e+01 ) ] .
 
 <uuid:89fbbae7-a5a3-4539-acfe-cf6bd02115db> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -2227,7 +2227,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048685e+05 6.471542e+06 2.5e+00 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159941e+02 -3.188795e+01 2.5e+00 ) ] .
+            geojson:coordinates ( 1.159941e+02 -3.188795e+01 -2.8787e+01 ) ] .
 
 <uuid:bd14602d-819d-4f21-8068-c0292c964133> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -2235,7 +2235,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048685e+05 6.471533e+06 1.25e+01 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159941e+02 -3.188804e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159941e+02 -3.188804e+01 -1.8787e+01 ) ] .
 
 <uuid:e2dada34-29b6-4e51-8911-ad5199d7fc25> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -2243,7 +2243,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048785e+05 6.471533e+06 2.5e+00 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159942e+02 -3.188804e+01 2.5e+00 ) ] .
+            geojson:coordinates ( 1.159942e+02 -3.188804e+01 -2.8786e+01 ) ] .
 
 <uuid:eb21daac-f715-4985-b298-a02e29143b46> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -2251,7 +2251,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048785e+05 6.471542e+06 1.25e+01 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159942e+02 -3.188795e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159942e+02 -3.188795e+01 -1.8786e+01 ) ] .
 
 <uuid:f924f074-3dd5-430e-a3f9-4af9d60c98e3> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -2259,7 +2259,7 @@ Dataset consists of eight points, 12 edges, six rings, six faces, one shell, and
             geojson:coordinates ( 4.048685e+05 6.471542e+06 1.25e+01 ) ] ;
     dct:time "2026-05-08T04:57:21.731215+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159941e+02 -3.188795e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159941e+02 -3.188795e+01 -1.8787e+01 ) ] .
 
 [] a geojson:FeatureCollection ;
     time: [ ] ;
@@ -2370,7 +2370,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99407161066546,
               -31.884890946830822,
-              7.0
+              -24.289
             ]
           },
           "place": {
@@ -2402,7 +2402,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99396592049114,
               -31.88489011040608,
-              7.0
+              -24.29
             ]
           },
           "place": {
@@ -2434,7 +2434,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99401961985716,
               -31.884812428470113,
-              7.0
+              -24.29
             ]
           },
           "place": {
@@ -2466,7 +2466,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99401905386198,
               -31.884864495270993,
-              15.165
+              -16.125
             ]
           },
           "place": {
@@ -2970,7 +2970,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99407161066546,
               -31.884890946830822,
-              7.0
+              -24.289
             ]
           },
           "place": {
@@ -3002,7 +3002,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99396592049114,
               -31.88489011040608,
-              7.0
+              -24.29
             ]
           },
           "place": {
@@ -3034,7 +3034,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99401961985716,
               -31.884812428470113,
-              7.0
+              -24.29
             ]
           },
           "place": {
@@ -3066,7 +3066,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             "coordinates": [
               115.99401905386198,
               -31.884864495270993,
-              15.165
+              -16.125
             ]
           },
           "place": {
@@ -3631,7 +3631,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             geojson:coordinates ( 4.04864e+05 6.471882e+06 7e+00 ) ] ;
     dct:time "2026-05-08T04:57:24.252469+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159941e+02 -3.188489e+01 7e+00 ) ] .
+            geojson:coordinates ( 1.159941e+02 -3.188489e+01 -2.4289e+01 ) ] .
 
 <uuid:9f19f896-9878-46dd-b769-c714f5ba017a> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -3639,7 +3639,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             geojson:coordinates ( 4.04859e+05 6.471885e+06 1.5165e+01 ) ] ;
     dct:time "2026-05-08T04:57:24.252469+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.15994e+02 -3.188486e+01 1.5165e+01 ) ] .
+            geojson:coordinates ( 1.15994e+02 -3.188486e+01 -1.6125e+01 ) ] .
 
 <uuid:c01a36a2-8d25-4aca-a2eb-3439608611be> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -3647,7 +3647,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             geojson:coordinates ( 4.04854e+05 6.471882e+06 7e+00 ) ] ;
     dct:time "2026-05-08T04:57:24.252469+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.15994e+02 -3.188489e+01 7e+00 ) ] .
+            geojson:coordinates ( 1.15994e+02 -3.188489e+01 -2.429e+01 ) ] .
 
 <uuid:cf012f5a-5407-4b5e-869c-c6e2d9115c8f> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -3655,7 +3655,7 @@ Dataset consists of four points, six edges, four rings, four faces, one shell, a
             geojson:coordinates ( 4.04859e+05 6.471891e+06 7e+00 ) ] ;
     dct:time "2026-05-08T04:57:24.252469+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.15994e+02 -3.188481e+01 7e+00 ) ] .
+            geojson:coordinates ( 1.15994e+02 -3.188481e+01 -2.429e+01 ) ] .
 
 [] a geojson:FeatureCollection ;
     time: [ ] ;
@@ -3762,7 +3762,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681565938386,
               -31.889146969952275,
-              10.971
+              -20.14
             ]
           },
           "place": {
@@ -3794,7 +3794,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681566228869,
               -31.889146699333942,
-              20.971
+              -10.14
             ]
           },
           "place": {
@@ -3826,7 +3826,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681469429936,
               -31.889236878385727,
-              21.0
+              -10.111
             ]
           },
           "place": {
@@ -3858,7 +3858,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681469139452,
               -31.889237149004064,
-              11.0
+              -20.111
             ]
           },
           "place": {
@@ -3890,7 +3890,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660426849475,
               -31.889145318008815,
-              10.971
+              -20.143
             ]
           },
           "place": {
@@ -3922,7 +3922,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660330029949,
               -31.889235497054838,
-              11.0
+              -20.114
             ]
           },
           "place": {
@@ -3954,7 +3954,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00670899874999,
               -31.88923605245505,
-              21.0
+              -10.112
             ]
           },
           "place": {
@@ -3986,7 +3986,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00670900155829,
               -31.889235790857335,
-              31.0
+              -0.112
             ]
           },
           "place": {
@@ -4018,7 +4018,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660330601355,
               -31.889234964838806,
-              31.0
+              -0.114
             ]
           },
           "place": {
@@ -4050,7 +4050,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660427420881,
               -31.889144785792777,
-              30.97
+              -0.144
             ]
           },
           "place": {
@@ -4082,7 +4082,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00670996965059,
               -31.88914561180843,
-              30.97
+              -0.142
             ]
           },
           "place": {
@@ -4114,7 +4114,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.0067099668423,
               -31.889145873406157,
-              20.971
+              -10.141
             ]
           },
           "place": {
@@ -4985,7 +4985,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "floors": [
               1
             ],
-            "volume": 2997.457
+            "volume": 2998.176
           }
         }
       ]
@@ -5078,7 +5078,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681565938386,
               -31.889146969952275,
-              10.971
+              -20.14
             ]
           },
           "place": {
@@ -5110,7 +5110,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681566228869,
               -31.889146699333942,
-              20.971
+              -10.14
             ]
           },
           "place": {
@@ -5142,7 +5142,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681469429936,
               -31.889236878385727,
-              21.0
+              -10.111
             ]
           },
           "place": {
@@ -5174,7 +5174,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00681469139452,
               -31.889237149004064,
-              11.0
+              -20.111
             ]
           },
           "place": {
@@ -5206,7 +5206,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660426849475,
               -31.889145318008815,
-              10.971
+              -20.143
             ]
           },
           "place": {
@@ -5238,7 +5238,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660330029949,
               -31.889235497054838,
-              11.0
+              -20.114
             ]
           },
           "place": {
@@ -5270,7 +5270,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00670899874999,
               -31.88923605245505,
-              21.0
+              -10.112
             ]
           },
           "place": {
@@ -5302,7 +5302,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00670900155829,
               -31.889235790857335,
-              31.0
+              -0.112
             ]
           },
           "place": {
@@ -5334,7 +5334,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660330601355,
               -31.889234964838806,
-              31.0
+              -0.114
             ]
           },
           "place": {
@@ -5366,7 +5366,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00660427420881,
               -31.889144785792777,
-              30.97
+              -0.144
             ]
           },
           "place": {
@@ -5398,7 +5398,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.00670996965059,
               -31.88914561180843,
-              30.97
+              -0.142
             ]
           },
           "place": {
@@ -5430,7 +5430,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "coordinates": [
               116.0067099668423,
               -31.889145873406157,
-              20.971
+              -10.141
             ]
           },
           "place": {
@@ -6301,7 +6301,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             "floors": [
               1
             ],
-            "volume": 2997.457
+            "volume": 2998.176
           }
         }
       ]
@@ -6591,7 +6591,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060636e+05 6.471411e+06 2.1e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160067e+02 -3.188924e+01 2.1e+01 ) ] .
+            geojson:coordinates ( 1.160067e+02 -3.188924e+01 -1.0112e+01 ) ] .
 
 <uuid:2ededa55-7f1d-498b-a5fb-d9bdddcb6a62> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6599,7 +6599,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060736e+05 6.471421e+06 1.0971e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160068e+02 -3.188915e+01 1.0971e+01 ) ] .
+            geojson:coordinates ( 1.160068e+02 -3.188915e+01 -2.014e+01 ) ] .
 
 <uuid:30f11458-fced-4df8-9ca3-df5a32739915> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6607,7 +6607,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060537e+05 6.471421e+06 1.0971e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160066e+02 -3.188915e+01 1.0971e+01 ) ] .
+            geojson:coordinates ( 1.160066e+02 -3.188915e+01 -2.0143e+01 ) ] .
 
 <uuid:3857f08b-3e0d-4be7-ba85-45b99d755800> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6615,7 +6615,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060537e+05 6.471421e+06 3.097e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160066e+02 -3.188914e+01 3.097e+01 ) ] .
+            geojson:coordinates ( 1.160066e+02 -3.188914e+01 -1.44e-01 ) ] .
 
 <uuid:47ea2814-8ec2-44ac-9809-d3561ed16860> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6623,7 +6623,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060736e+05 6.471411e+06 2.1e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160068e+02 -3.188924e+01 2.1e+01 ) ] .
+            geojson:coordinates ( 1.160068e+02 -3.188924e+01 -1.0111e+01 ) ] .
 
 <uuid:5d6d6674-9754-469b-9297-5e523b5f3c66> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6631,7 +6631,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060736e+05 6.471411e+06 1.1e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160068e+02 -3.188924e+01 1.1e+01 ) ] .
+            geojson:coordinates ( 1.160068e+02 -3.188924e+01 -2.0111e+01 ) ] .
 
 <uuid:6d6376b6-1cae-413c-ae60-4f9de4ada3cb> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6639,7 +6639,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060537e+05 6.471411e+06 3.1e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160066e+02 -3.188923e+01 3.1e+01 ) ] .
+            geojson:coordinates ( 1.160066e+02 -3.188923e+01 -1.14e-01 ) ] .
 
 <uuid:710447e6-872f-4bd8-b457-db63aa5aa32c> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6647,7 +6647,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060636e+05 6.471411e+06 3.1e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160067e+02 -3.188924e+01 3.1e+01 ) ] .
+            geojson:coordinates ( 1.160067e+02 -3.188924e+01 -1.12e-01 ) ] .
 
 <uuid:7c50d3f0-7874-4ed7-9ebd-13eebcdfe090> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6655,7 +6655,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060736e+05 6.471421e+06 2.0971e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160068e+02 -3.188915e+01 2.0971e+01 ) ] .
+            geojson:coordinates ( 1.160068e+02 -3.188915e+01 -1.014e+01 ) ] .
 
 <uuid:7defdbf2-bc1d-431c-be24-30ac6dbc6535> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6663,7 +6663,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060537e+05 6.471411e+06 1.1e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160066e+02 -3.188924e+01 1.1e+01 ) ] .
+            geojson:coordinates ( 1.160066e+02 -3.188924e+01 -2.0114e+01 ) ] .
 
 <uuid:7f0616be-94a5-4c31-a8d7-5d8e4fbcbd15> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6671,7 +6671,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060636e+05 6.471421e+06 2.0971e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160067e+02 -3.188915e+01 2.0971e+01 ) ] .
+            geojson:coordinates ( 1.160067e+02 -3.188915e+01 -1.0141e+01 ) ] .
 
 <uuid:e56433eb-e0db-465b-aa4e-cbda99cbbe31> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -6679,7 +6679,7 @@ Dataset consists of 12 points, 18 edges, eight rings, eight faces, one shell, an
             geojson:coordinates ( 4.060636e+05 6.471421e+06 3.097e+01 ) ] ;
     dct:time "2026-05-08T04:57:26.783878+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.160067e+02 -3.188915e+01 3.097e+01 ) ] .
+            geojson:coordinates ( 1.160067e+02 -3.188915e+01 -1.42e-01 ) ] .
 
 [] a geojson:FeatureCollection ;
     time: [ ] ;
@@ -30394,7 +30394,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99215095371282,
               -31.88815772870778,
-              16.0
+              -15.313
             ]
           },
           "place": {
@@ -30426,7 +30426,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204525987012,
               -31.888156890609896,
-              16.0
+              -15.314
             ]
           },
           "place": {
@@ -30458,7 +30458,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204427752434,
               -31.888247069268285,
-              16.0
+              -15.314
             ]
           },
           "place": {
@@ -30490,7 +30490,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214997147,
               -31.888247907369106,
-              16.0
+              -15.313
             ]
           },
           "place": {
@@ -30522,7 +30522,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214997147,
               -31.888247907369106,
-              6.0
+              -25.313
             ]
           },
           "place": {
@@ -30554,7 +30554,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99215095371282,
               -31.88815772870778,
-              6.0
+              -25.313
             ]
           },
           "place": {
@@ -30586,7 +30586,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204525987012,
               -31.888156890609896,
-              6.0
+              -25.314
             ]
           },
           "place": {
@@ -30618,7 +30618,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204427752434,
               -31.888247069268285,
-              6.0
+              -25.314
             ]
           },
           "place": {
@@ -30650,7 +30650,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99213949715845,
               -31.888238802965606,
-              15.0
+              -16.313
             ]
           },
           "place": {
@@ -30682,7 +30682,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99205494835368,
               -31.888238132535495,
-              15.0
+              -16.314
             ]
           },
           "place": {
@@ -30714,7 +30714,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99205573416313,
               -31.888165995020888,
-              15.0
+              -16.314
             ]
           },
           "place": {
@@ -30746,7 +30746,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214028300025,
               -31.888166656428563,
-              15.0
+              -16.313
             ]
           },
           "place": {
@@ -30778,7 +30778,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.9920557342614,
               -31.888165986000313,
-              7.0
+              -24.314
             ]
           },
           "place": {
@@ -30810,7 +30810,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214028300025,
               -31.888166656428563,
-              7.0
+              -24.313
             ]
           },
           "place": {
@@ -30842,7 +30842,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99205494835368,
               -31.888238132535495,
-              7.0
+              -24.314
             ]
           },
           "place": {
@@ -30874,7 +30874,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99213949715845,
               -31.888238802965606,
-              7.0
+              -24.313
             ]
           },
           "place": {
@@ -32013,27 +32013,27 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "directed_references": [
               {
                 "ref": "uuid:be4fb1b1-74f2-44ce-893e-d824dcc36f2e",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:9d955daa-c431-4007-a977-3a63510446ba",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:ece9f6ce-f93a-4f47-9c9e-513e83505ae5",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:293b4aab-a1c2-47e1-9a55-6b3409041efe",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:f9a9982b-b19c-48b5-bf3a-8de757299494",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:9eb1cfc1-5ae5-4de9-80a9-5c1b23360efb",
-                "orientation": "+"
+                "orientation": "-"
               }
             ]
           },
@@ -32072,7 +32072,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "floors": [
               1
             ],
-            "volume": 487.765
+            "volume": 487.736
           }
         }
       ]
@@ -32165,7 +32165,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99215095371282,
               -31.88815772870778,
-              16.0
+              -15.313
             ]
           },
           "place": {
@@ -32197,7 +32197,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204525987012,
               -31.888156890609896,
-              16.0
+              -15.314
             ]
           },
           "place": {
@@ -32229,7 +32229,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204427752434,
               -31.888247069268285,
-              16.0
+              -15.314
             ]
           },
           "place": {
@@ -32261,7 +32261,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214997147,
               -31.888247907369106,
-              16.0
+              -15.313
             ]
           },
           "place": {
@@ -32293,7 +32293,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214997147,
               -31.888247907369106,
-              6.0
+              -25.313
             ]
           },
           "place": {
@@ -32325,7 +32325,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99215095371282,
               -31.88815772870778,
-              6.0
+              -25.313
             ]
           },
           "place": {
@@ -32357,7 +32357,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204525987012,
               -31.888156890609896,
-              6.0
+              -25.314
             ]
           },
           "place": {
@@ -32389,7 +32389,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99204427752434,
               -31.888247069268285,
-              6.0
+              -25.314
             ]
           },
           "place": {
@@ -32421,7 +32421,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99213949715845,
               -31.888238802965606,
-              15.0
+              -16.313
             ]
           },
           "place": {
@@ -32453,7 +32453,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99205494835368,
               -31.888238132535495,
-              15.0
+              -16.314
             ]
           },
           "place": {
@@ -32485,7 +32485,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99205573416313,
               -31.888165995020888,
-              15.0
+              -16.314
             ]
           },
           "place": {
@@ -32517,7 +32517,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214028300025,
               -31.888166656428563,
-              15.0
+              -16.313
             ]
           },
           "place": {
@@ -32549,7 +32549,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.9920557342614,
               -31.888165986000313,
-              7.0
+              -24.314
             ]
           },
           "place": {
@@ -32581,7 +32581,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99214028300025,
               -31.888166656428563,
-              7.0
+              -24.313
             ]
           },
           "place": {
@@ -32613,7 +32613,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99205494835368,
               -31.888238132535495,
-              7.0
+              -24.314
             ]
           },
           "place": {
@@ -32645,7 +32645,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "coordinates": [
               115.99213949715845,
               -31.888238802965606,
-              7.0
+              -24.313
             ]
           },
           "place": {
@@ -33784,27 +33784,27 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "directed_references": [
               {
                 "ref": "uuid:be4fb1b1-74f2-44ce-893e-d824dcc36f2e",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:9d955daa-c431-4007-a977-3a63510446ba",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:ece9f6ce-f93a-4f47-9c9e-513e83505ae5",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:293b4aab-a1c2-47e1-9a55-6b3409041efe",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:f9a9982b-b19c-48b5-bf3a-8de757299494",
-                "orientation": "+"
+                "orientation": "-"
               },
               {
                 "ref": "uuid:9eb1cfc1-5ae5-4de9-80a9-5c1b23360efb",
-                "orientation": "+"
+                "orientation": "-"
               }
             ]
           },
@@ -33843,7 +33843,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             "floors": [
               1
             ],
-            "volume": 487.765
+            "volume": 487.736
           }
         }
       ]
@@ -34038,12 +34038,12 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
 
 <uuid:97a089af-4929-4d36-8e01-74f573343edb> a geojson:Feature ;
     geojson:topology [ a topo:Shell ;
-            topo:directedReferences ( [ topo:orientation "+" ;
-                        topo:ref <uuid:be4fb1b1-74f2-44ce-893e-d824dcc36f2e> ] [ topo:orientation "+" ;
-                        topo:ref <uuid:9d955daa-c431-4007-a977-3a63510446ba> ] [ topo:orientation "+" ;
-                        topo:ref <uuid:ece9f6ce-f93a-4f47-9c9e-513e83505ae5> ] [ topo:orientation "+" ;
-                        topo:ref <uuid:293b4aab-a1c2-47e1-9a55-6b3409041efe> ] [ topo:orientation "+" ;
-                        topo:ref <uuid:f9a9982b-b19c-48b5-bf3a-8de757299494> ] [ topo:orientation "+" ;
+            topo:directedReferences ( [ topo:orientation "-" ;
+                        topo:ref <uuid:be4fb1b1-74f2-44ce-893e-d824dcc36f2e> ] [ topo:orientation "-" ;
+                        topo:ref <uuid:9d955daa-c431-4007-a977-3a63510446ba> ] [ topo:orientation "-" ;
+                        topo:ref <uuid:ece9f6ce-f93a-4f47-9c9e-513e83505ae5> ] [ topo:orientation "-" ;
+                        topo:ref <uuid:293b4aab-a1c2-47e1-9a55-6b3409041efe> ] [ topo:orientation "-" ;
+                        topo:ref <uuid:f9a9982b-b19c-48b5-bf3a-8de757299494> ] [ topo:orientation "-" ;
                         topo:ref <uuid:9eb1cfc1-5ae5-4de9-80a9-5c1b23360efb> ] ) ] .
 
 <uuid:9b0462a4-17da-4cc3-afb8-5b3456c1f64d> a geojson:Feature ;
@@ -34233,7 +34233,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046767e+05 6.471517e+06 7e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188817e+01 7e+00 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188817e+01 -2.4314e+01 ) ] .
 
 <uuid:34f19100-3777-4e4c-a8c3-813b7cc33e2f> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34241,7 +34241,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046767e+05 6.471509e+06 7e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188824e+01 7e+00 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188824e+01 -2.4314e+01 ) ] .
 
 <uuid:584d6409-5955-40a0-9e78-f72a68e7ba45> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34249,7 +34249,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046857e+05 6.471508e+06 6e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188825e+01 6e+00 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188825e+01 -2.5313e+01 ) ] .
 
 <uuid:5acf4c17-a093-4132-a56f-eba8ddcd4617> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34257,7 +34257,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046857e+05 6.471508e+06 1.6e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188825e+01 1.6e+01 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188825e+01 -1.5313e+01 ) ] .
 
 <uuid:685eb7a5-2cea-4c3e-b4a7-07c1099fc11a> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34265,7 +34265,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046847e+05 6.471509e+06 7e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188824e+01 7e+00 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188824e+01 -2.4313e+01 ) ] .
 
 <uuid:6fd7bc13-1060-4657-8a7d-b451417c1da5> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34273,7 +34273,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046847e+05 6.471517e+06 7e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188817e+01 7e+00 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188817e+01 -2.4313e+01 ) ] .
 
 <uuid:76089ad4-bb0c-4a22-821a-e0aa84d75250> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34281,7 +34281,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046847e+05 6.471509e+06 1.5e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188824e+01 1.5e+01 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188824e+01 -1.6313e+01 ) ] .
 
 <uuid:a31a7340-6d72-4830-a02d-481fd2c785a7> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34289,7 +34289,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046767e+05 6.471517e+06 1.5e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188817e+01 1.5e+01 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188817e+01 -1.6314e+01 ) ] .
 
 <uuid:a982fa1d-d5dd-4ccc-be27-f345e6e1be2d> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34297,7 +34297,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046857e+05 6.471518e+06 6e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159922e+02 -3.188816e+01 6e+00 ) ] .
+            geojson:coordinates ( 1.159922e+02 -3.188816e+01 -2.5313e+01 ) ] .
 
 <uuid:aad5edc3-b7bb-4ade-bebe-401391f98d55> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34305,7 +34305,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046757e+05 6.471508e+06 6e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.15992e+02 -3.188825e+01 6e+00 ) ] .
+            geojson:coordinates ( 1.15992e+02 -3.188825e+01 -2.5314e+01 ) ] .
 
 <uuid:bca76716-1720-4e5f-a212-ca1b7d885919> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34313,7 +34313,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046847e+05 6.471517e+06 1.5e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188817e+01 1.5e+01 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188817e+01 -1.6313e+01 ) ] .
 
 <uuid:c1a53dd7-865c-4f66-a191-9e21ddf7ed0c> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34321,7 +34321,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046857e+05 6.471518e+06 1.6e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159922e+02 -3.188816e+01 1.6e+01 ) ] .
+            geojson:coordinates ( 1.159922e+02 -3.188816e+01 -1.5313e+01 ) ] .
 
 <uuid:cd5bc415-92f3-49a9-9dd7-ac7bc9e2aed0> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34329,7 +34329,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046757e+05 6.471518e+06 6e+00 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.15992e+02 -3.188816e+01 6e+00 ) ] .
+            geojson:coordinates ( 1.15992e+02 -3.188816e+01 -2.5314e+01 ) ] .
 
 <uuid:dc93a50d-142f-4fc5-8ef6-db015696c54d> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34337,7 +34337,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046757e+05 6.471518e+06 1.6e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.15992e+02 -3.188816e+01 1.6e+01 ) ] .
+            geojson:coordinates ( 1.15992e+02 -3.188816e+01 -1.5314e+01 ) ] .
 
 <uuid:e369117f-e422-42e0-88e1-5ba968184ff9> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34345,7 +34345,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046767e+05 6.471509e+06 1.5e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159921e+02 -3.188824e+01 1.5e+01 ) ] .
+            geojson:coordinates ( 1.159921e+02 -3.188824e+01 -1.6314e+01 ) ] .
 
 <uuid:ff92a0ed-dc52-4d2b-97ed-468ac577fc69> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -34353,7 +34353,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 12 faces, two shells, and one
             geojson:coordinates ( 4.046757e+05 6.471508e+06 1.6e+01 ) ] ;
     dct:time "2026-05-18T00:57:08.413256+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.15992e+02 -3.188825e+01 1.6e+01 ) ] .
+            geojson:coordinates ( 1.15992e+02 -3.188825e+01 -1.5314e+01 ) ] .
 
 [] a geojson:FeatureCollection ;
     time: [ ] ;
@@ -34472,7 +34472,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953291633164,
               -31.89062412837426,
-              10.5
+              -20.846
             ]
           },
           "place": {
@@ -34504,7 +34504,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953193144317,
               -31.89071430692773,
-              10.5
+              -20.846
             ]
           },
           "place": {
@@ -34536,7 +34536,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953193144317,
               -31.89071430692773,
-              20.5
+              -10.846
             ]
           },
           "place": {
@@ -34568,7 +34568,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953291633164,
               -31.89062412837426,
-              20.5
+              -10.846
             ]
           },
           "place": {
@@ -34600,7 +34600,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963861291055,
               -31.89062496861885,
-              10.5
+              -20.845
             ]
           },
           "place": {
@@ -34632,7 +34632,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963861291055,
               -31.89062496861885,
-              20.5
+              -10.845
             ]
           },
           "place": {
@@ -34664,7 +34664,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963762812505,
               -31.890715147175253,
-              10.5
+              -20.845
             ]
           },
           "place": {
@@ -34696,7 +34696,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963762812505,
               -31.890715147175253,
-              20.5
+              -10.845
             ]
           },
           "place": {
@@ -34728,7 +34728,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9896384159932,
               -31.890643000722022,
-              18.5
+              -12.845
             ]
           },
           "place": {
@@ -34760,7 +34760,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963782514161,
               -31.890697106051743,
-              18.5
+              -12.845
             ]
           },
           "place": {
@@ -34792,7 +34792,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9896384159932,
               -31.890643000722022,
-              12.5
+              -18.845
             ]
           },
           "place": {
@@ -34824,7 +34824,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963782514161,
               -31.890697106051743,
-              12.5
+              -18.845
             ]
           },
           "place": {
@@ -34856,7 +34856,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895538544841,
               -31.890642328499293,
-              12.5
+              -18.846
             ]
           },
           "place": {
@@ -34888,7 +34888,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895532635831,
               -31.890696433827607,
-              12.5
+              -18.846
             ]
           },
           "place": {
@@ -34920,7 +34920,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895538544841,
               -31.890642328499293,
-              18.5
+              -12.846
             ]
           },
           "place": {
@@ -34952,7 +34952,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895532635831,
               -31.890696433827607,
-              18.5
+              -12.846
             ]
           },
           "place": {
@@ -36203,7 +36203,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953291633164,
               -31.89062412837426,
-              10.5
+              -20.846
             ]
           },
           "place": {
@@ -36235,7 +36235,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953193144317,
               -31.89071430692773,
-              10.5
+              -20.846
             ]
           },
           "place": {
@@ -36267,7 +36267,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953193144317,
               -31.89071430692773,
-              20.5
+              -10.846
             ]
           },
           "place": {
@@ -36299,7 +36299,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98953291633164,
               -31.89062412837426,
-              20.5
+              -10.846
             ]
           },
           "place": {
@@ -36331,7 +36331,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963861291055,
               -31.89062496861885,
-              10.5
+              -20.845
             ]
           },
           "place": {
@@ -36363,7 +36363,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963861291055,
               -31.89062496861885,
-              20.5
+              -10.845
             ]
           },
           "place": {
@@ -36395,7 +36395,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963762812505,
               -31.890715147175253,
-              10.5
+              -20.845
             ]
           },
           "place": {
@@ -36427,7 +36427,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963762812505,
               -31.890715147175253,
-              20.5
+              -10.845
             ]
           },
           "place": {
@@ -36459,7 +36459,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9896384159932,
               -31.890643000722022,
-              18.5
+              -12.845
             ]
           },
           "place": {
@@ -36491,7 +36491,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963782514161,
               -31.890697106051743,
-              18.5
+              -12.845
             ]
           },
           "place": {
@@ -36523,7 +36523,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9896384159932,
               -31.890643000722022,
-              12.5
+              -18.845
             ]
           },
           "place": {
@@ -36555,7 +36555,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.98963782514161,
               -31.890697106051743,
-              12.5
+              -18.845
             ]
           },
           "place": {
@@ -36587,7 +36587,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895538544841,
               -31.890642328499293,
-              12.5
+              -18.846
             ]
           },
           "place": {
@@ -36619,7 +36619,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895532635831,
               -31.890696433827607,
-              12.5
+              -18.846
             ]
           },
           "place": {
@@ -36651,7 +36651,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895538544841,
               -31.890642328499293,
-              18.5
+              -12.846
             ]
           },
           "place": {
@@ -36683,7 +36683,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             "coordinates": [
               115.9895532635831,
               -31.890696433827607,
-              18.5
+              -12.846
             ]
           },
           "place": {
@@ -38219,7 +38219,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.471242e+06 1.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189062e+01 1.05e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189062e+01 -2.0845e+01 ) ] .
 
 <uuid:3cf453ea-d869-4bd7-b3da-c683276bba6f> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38227,7 +38227,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.47124e+06 1.85e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189064e+01 1.85e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189064e+01 -1.2845e+01 ) ] .
 
 <uuid:3f45a6c1-29b0-4440-8beb-170b96f2a9b6> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38235,7 +38235,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044407e+05 6.471242e+06 1.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159895e+02 -3.189062e+01 1.05e+01 ) ] .
+            geojson:coordinates ( 1.159895e+02 -3.189062e+01 -2.0846e+01 ) ] .
 
 <uuid:57ed804e-51ef-4240-bc46-a9cc0f01562b> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38243,7 +38243,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044407e+05 6.471242e+06 2.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159895e+02 -3.189062e+01 2.05e+01 ) ] .
+            geojson:coordinates ( 1.159895e+02 -3.189062e+01 -1.0846e+01 ) ] .
 
 <uuid:7c8ac01f-1514-48ad-a6f3-6fcbe9c21d03> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38251,7 +38251,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044426e+05 6.471234e+06 1.85e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.18907e+01 1.85e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.18907e+01 -1.2846e+01 ) ] .
 
 <uuid:7d6f1a6e-d89f-4505-a779-7b1ab044cb54> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38259,7 +38259,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.471234e+06 1.25e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.18907e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.18907e+01 -1.8845e+01 ) ] .
 
 <uuid:7dbd23f0-8173-4dfa-91f1-53129738520f> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38267,7 +38267,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.471234e+06 1.85e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.18907e+01 1.85e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.18907e+01 -1.2845e+01 ) ] .
 
 <uuid:8405e765-0540-4c14-8cee-662ffa1a8fbd> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38275,7 +38275,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.471242e+06 2.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189062e+01 2.05e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189062e+01 -1.0845e+01 ) ] .
 
 <uuid:97e57f30-94e6-4871-8176-da926297232f> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38283,7 +38283,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044426e+05 6.47124e+06 1.25e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189064e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189064e+01 -1.8846e+01 ) ] .
 
 <uuid:98d4e171-bd19-44bd-ba29-7c46d1fae1ca> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38291,7 +38291,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.471232e+06 1.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189072e+01 1.05e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189072e+01 -2.0845e+01 ) ] .
 
 <uuid:a3bf8f35-cf71-437e-b0ef-d21cb6b63593> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38299,7 +38299,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044407e+05 6.471232e+06 2.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159895e+02 -3.189071e+01 2.05e+01 ) ] .
+            geojson:coordinates ( 1.159895e+02 -3.189071e+01 -1.0846e+01 ) ] .
 
 <uuid:a4f741a8-dcda-415c-80ec-2d5a7d84c368> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38307,7 +38307,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.47124e+06 1.25e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189064e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189064e+01 -1.8845e+01 ) ] .
 
 <uuid:bbea1ffa-82a4-4c52-8e89-db5d4c7a0c25> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38315,7 +38315,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044426e+05 6.471234e+06 1.25e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.18907e+01 1.25e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.18907e+01 -1.8846e+01 ) ] .
 
 <uuid:bc2c9cb5-2a49-4335-a4d2-ec74be876177> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38323,7 +38323,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044407e+05 6.471232e+06 1.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159895e+02 -3.189071e+01 1.05e+01 ) ] .
+            geojson:coordinates ( 1.159895e+02 -3.189071e+01 -2.0846e+01 ) ] .
 
 <uuid:cfc8b55e-1745-4943-a559-7263a49b9568> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38331,7 +38331,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044506e+05 6.471232e+06 2.05e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189072e+01 2.05e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189072e+01 -1.0845e+01 ) ] .
 
 <uuid:ef3dcc76-513c-4043-980b-2764b7b341e4> a <file:///github/workspace/BoundaryMark>,
         geojson:Feature ;
@@ -38339,7 +38339,7 @@ Dataset consists of 16 points, 24 edges, 12 rings, 11 faces, one shell, and one 
             geojson:coordinates ( 4.044426e+05 6.47124e+06 1.85e+01 ) ] ;
     dct:time "2026-05-19T03:52:52.187308+00:00" ;
     geojson:geometry [ a geojson:Point ;
-            geojson:coordinates ( 1.159896e+02 -3.189064e+01 1.85e+01 ) ] .
+            geojson:coordinates ( 1.159896e+02 -3.189064e+01 -1.2846e+01 ) ] .
 
 [] a geojson:FeatureCollection ;
     time: [ ] ;
@@ -52810,7 +52810,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.geo.topo.features.topo-feature-multi-collection
   register: https://ogcincubator.github.io/topo-feature/build/register.json
   version: '0.1'
-  dateOfLastChange: '2026-11-01'
+  dateOfLastChange: '2026-12-17'
 
 ```
 
